@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <AssemblyName>MvcApplication</AssemblyName>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MvcApplication</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Global.asax.cs"></Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scripts\jquery-2.0.3.intellisense.js"></None>
+    <None Include="Service References\MyNorthwindCategorieService\CategorieService.wsdl"></None>
+    <None Include="Service References\MyNorthwindCustomerService\CustomerService.wsdl"></None>
+    <None Include="Service References\MyNorthwindCategorieService\CategorieService.disco"></None>
+    <None Include="Service References\MyNorthwindCategorieService\configuration91.svcinfo"></None>
+    <None Include="Service References\MyNorthwindCategorieService\configuration.svcinfo"></None>
+    <None Include="Service References\MyNorthwindCategorieService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\MyNorthwindGeneralService\GeneralService.disco"></None>
+    <None Include="Service References\MyNorthwindGeneralService\configuration91.svcinfo"></None>
+    <None Include="Service References\MyNorthwindGeneralService\configuration.svcinfo"></None>
+    <None Include="Service References\MyNorthwindGeneralService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\MyNorthwindCustomerService\CustomerService.disco"></None>
+    <None Include="Service References\MyNorthwindCustomerService\configuration91.svcinfo"></None>
+    <None Include="Service References\MyNorthwindCustomerService\configuration.svcinfo"></None>
+    <None Include="Service References\MyNorthwindCustomerService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\MyNorthwindOrderService\OrderService.disco"></None>
+    <None Include="Service References\MyNorthwindOrderService\configuration91.svcinfo"></None>
+    <None Include="Service References\MyNorthwindOrderService\configuration.svcinfo"></None>
+    <None Include="Service References\MyNorthwindOrderService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\MyNorthwindOrderService\OrderService.wsdl"></None>
+    <None Include="Service References\MyNorthwindProductService\ProductService.disco"></None>
+    <None Include="Service References\MyNorthwindProductService\configuration91.svcinfo"></None>
+    <None Include="Service References\MyNorthwindProductService\configuration.svcinfo"></None>
+    <None Include="Service References\MyNorthwindProductService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\MyNorthwindRegionService\RegionService.disco"></None>
+    <None Include="Service References\MyNorthwindRegionService\configuration91.svcinfo"></None>
+    <None Include="Service References\MyNorthwindRegionService\configuration.svcinfo"></None>
+    <None Include="Service References\MyNorthwindRegionService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\MyNorthwindGeneralService\GeneralService.wsdl"></None>
+    <None Include="Service References\MyNorthwindProductService\ProductService.wsdl"></None>
+    <None Include="Service References\MyNorthwindRegionService\RegionService.wsdl"></None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\"></Folder>
+    <Folder Include="Models\"></Folder>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\"></WCFMetadata>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\MyNorthwindCategorieService\"></WCFMetadataStorage>
+    <WCFMetadataStorage Include="Service References\MyNorthwindCustomerService\"></WCFMetadataStorage>
+    <WCFMetadataStorage Include="Service References\MyNorthwindGeneralService\"></WCFMetadataStorage>
+    <WCFMetadataStorage Include="Service References\MyNorthwindOrderService\"></WCFMetadataStorage>
+    <WCFMetadataStorage Include="Service References\MyNorthwindProductService\"></WCFMetadataStorage>
+    <WCFMetadataStorage Include="Service References\MyNorthwindRegionService\"></WCFMetadataStorage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\MyNorthwindGeneralService\GeneralService.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\MyNorthwindGeneralService\GeneralService1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.ServiceModel.Primitives" Version="8.1.2"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="2.2.0"></PackageReference>
+    <PackageReference Include="Ninject" Version="3.3.6"></PackageReference>
+    <PackageReference Include="jQuery" Version="3.7.0"></PackageReference>
+    <PackageReference Include="Microsoft.AspNet.WebApi.Client" Version="6.0.0"></PackageReference>
+    <PackageReference Include="Microsoft.AspNet.WebApi.Client.fr" Version="6.0.0"></PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4"></PackageReference>
+  </ItemGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}"></FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

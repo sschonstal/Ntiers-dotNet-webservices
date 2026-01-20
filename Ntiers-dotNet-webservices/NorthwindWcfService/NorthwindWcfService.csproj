@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>NorthwindWcfService</AssemblyName>
+    <OutputType>Library</OutputType>
+    <RootNamespace>NorthwindWcfService</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <WcfConfigValidationEnabled>True</WcfConfigValidationEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"></FrameworkReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\"></Folder>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.ServiceModel.Primitives" Version="8.1.2"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="2.2.0"></PackageReference>
+    <PackageReference Include="Ninject.Extensions.Wcf" Version="3.0.0.5"></PackageReference>
+    <PackageReference Include="Ninject" Version="3.3.6"></PackageReference>
+    <PackageReference Include="Ninject.Web.Common" Version="3.3.2"></PackageReference>
+    <PackageReference Include="EntityFramework" Version="6.5.1"></PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NorthwindDAL/NorthwindDAL.csproj"></ProjectReference>
+    <ProjectReference Include="../NorthwindBLL/NorthwindBLL.csproj"></ProjectReference>
+  </ItemGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}"></FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
